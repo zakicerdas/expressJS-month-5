@@ -1,0 +1,108 @@
+
+{
+  "flame_chasers": [
+    {
+      "id": 1,
+      "name": "Elysia",
+      "signet": "Signet of Ego",
+      "description": "The first Flame-Chaser and the leader of the group. Known as the 'Embodiment of Ego' and the most beautiful woman in the world. She carries the secret of her true nature as a Herrscher.",
+      "role": "Leader",
+      "element": "Physical"
+    },
+    {
+      "id": 2,
+      "name": "Eden",
+      "signet": "Signet of Gold",
+      "description": "A world-renowned superstar and musician who represents wealth and artistry. She sacrificed her entire fortune to support the MOTH organization in the fight against the Honkai.",
+      "role": "Sponsor",
+      "element": "Lightning"
+    },
+    {
+      "id": 3,
+      "name": "Aponia",
+      "signet": "Signet of Discipline",
+      "description": "Former nun who possesses powerful psychic abilities. She can see into people's hearts and impose 'Discipline' upon them. Known for her serene but formidable presence.",
+      "role": "Psychic",
+      "element": "Lightning"
+    },
+    {
+      "id": 4,
+      "name": "Vill-V",
+      "signet": "Signet of Helix",
+      "description": "A genius inventor and engineer with multiple personalities. She created many advanced technologies and weapons for the Flame-Chasers, including the Divine Keys.",
+      "role": "Inventor",
+      "element": "Fire"
+    },
+    {
+      "id": 5,
+      "name": "Kalpas",
+      "signet": "Signet of Decimation",
+      "description": "A berserker with immense strength and a violent temperament. He wears a mask to conceal his scarred face and possesses incredible regenerative abilities.",
+      "role": "Berserker",
+      "element": "Fire"
+    },
+    {
+      "id": 6,
+      "name": "Sakura",
+      "signet": "Signet of Setsuna",
+      "description": "A kunoichi from the Far East who seeks to save her sister Rin. She possesses incredible speed and swordsmanship skills, specializing in instant kills.",
+      "role": "Assassin",
+      "element": "Ice"
+    },
+    {
+      "id": 7,
+      "name": "Su",
+      "signet": "Signet of Bodhi",
+      "description": "A calm and wise physician from the Bharat region. He possesses the power to observe parallel worlds and seeks the best possible future for humanity.",
+      "role": "Strategist",
+      "element": "Lightning"
+    },
+    {
+      "id": 8,
+      "name": "Kosma",
+      "signet": "Signet of Beast",
+      "description": "A quiet young man who can transform into a powerful beast-like form. He struggles to control his Honkai-enhanced abilities and maintains a gentle personality.",
+      "role": "Guardian",
+      "element": "Lightning"
+    },
+    {
+      "id": 9,
+      "name": "Mobius",
+      "signet": "Signet of Infinity",
+      "description": "A brilliant but morally ambiguous scientist obsessed with immortality and evolution. She constantly seeks to transcend human limitations through her experiments.",
+      "role": "Researcher",
+      "element": "Lightning"
+    },
+    {
+      "id": 10,
+      "name": "Hua",
+      "signet": "Signet of Vicissitude",
+      "description": "A martial artist who has lived for over 50,000 years. She carries the memories and burdens of the previous era, mentoring Kiana in the current era.",
+      "role": "Martial Artist",
+      "element": "Ice"
+    },
+    {
+      "id": 11,
+      "name": "Griseo",
+      "signet": "Signet of Stars",
+      "description": "A young child with the power to manifest her paintings into reality. She represents innocence and creativity among the Flame-Chasers.",
+      "role": "Artist",
+      "element": "Ice"
+    },
+    {
+      "id": 12,
+      "name": "Pardofelis",
+      "signet": "Signet of Reverie",
+      "description": "A cheerful and greedy merchant who loves money and treasures. Despite her greedy nature, she has a good heart and helps others when needed.",
+      "role": "Merchant",
+      "element": "Ice"
+    },
+    {
+      "id": 13,
+      "name": "Kevin",
+      "signet": "Signet of Deliverance",
+      "description": "The strongest MANTIS and the final leader of the Flame-Chasers. He carries the burden of saving humanity at any cost, even if it means becoming a monster.",
+      "role": "Final Leader",
+      "element": "Ice"
+    }
+  ]}
